@@ -26,6 +26,23 @@ context and no answer to copy. Observed results are recorded as they happened.
   real input rather than in a contrived second input, which is the honest shape of this
   job: competitor pricing pages are routinely silent on the dimension you care about.
 
+## Reusability check — a second, unrelated brief
+
+The same skill, unedited, was run against `demo/input/linear-vs-competitors.md`: a
+different category (project tracking, not social media), different companies, and four
+different dimensions (free-tier caps, guest access, audit logs, uptime SLA). Nothing in
+the skill was changed between runs.
+
+Result: `demo/output/linear-why-us-matrix.md`. 1 advantage, 2 disadvantages, 1 parity,
+4 not comparable. Wall time 138s.
+
+The run also hit an **unplanned real-world retrieval failure**: the Atlassian Jira pricing
+page returned only its page title with the body truncated, twice. The skill recorded all
+five Jira cells as `not retrieved`, marked every Linear-vs-Jira verdict `not comparable`,
+and did not substitute a different Atlassian URL or fill the column from prior knowledge
+of Jira. This was not a contrived failure case; it is the failure behavior occurring on
+its own, in a run that was testing something else.
+
 ## Run context
 
 - **Agent:** Claude Code 2.1.250 (Claude Opus 5), headless `claude -p`, live web fetches

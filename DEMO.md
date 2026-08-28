@@ -39,6 +39,6 @@
 
 ## Close — 5 seconds
 
-**Reusable on:** Any product in any category. Swap the URLs and dimensions in the input brief — nothing in the skill names Planable, Buffer, or Hootsuite.
+**Reusable on:** Any product in any category — demonstrated, not asserted. The same unedited skill was run on a second brief, [`demo/input/linear-vs-competitors.md`](demo/input/linear-vs-competitors.md) (Linear vs Jira vs Asana, four different dimensions), producing [`demo/output/linear-why-us-matrix.md`](demo/output/linear-why-us-matrix.md). On that run Atlassian's page failed to load — so it recorded five `not retrieved` cells and refused to compare Jira at all, unprompted.
 
 **Material limitation:** It reads only the pages it is given, and it exceeds the 60-second demo budget. A capability a competitor has but does not state on that page shows up as a gap, not as a competitor strength.
