@@ -1,1 +1,1 @@
-$TODO-skill-name Use the input at demo/input/TODO-file and produce TODO the observable result named in DEMO.md.
+$why-us-evidence-matrix Use the input at demo/input/planable-vs-competitors.md and write the evidence matrix to demo/output/planable-why-us-matrix.md, with a quote, source URL, retrieval date, and confidence in every stated cell.
